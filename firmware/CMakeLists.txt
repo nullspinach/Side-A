@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(PROJECT_VER "1.6.0")
+set(COMPONENTS main)
+project(nullspinach_side_a)

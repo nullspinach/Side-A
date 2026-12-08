@@ -1,0 +1,28 @@
+SIDE A  /  nullspinach
+
+The original Side A source, Nullspinach character art, dance data, Neon Run
+demo, test animation, tools and documentation are provided under the MIT
+license in the repository root. The player builds on the Nullspinach ADV
+board code and character renderer.
+
+Neon Run is a 33-second synth piece by nullspinach. The synthesizer lives
+in tools/neon.py. The looping flower scene is drawn by tools/testclip.c.
+
+Source included from other projects
+
+  minimp3 by lieff and contributors
+  https://github.com/lieff/minimp3
+  CC0 1.0 public-domain dedication. See firmware/main/minimp3.h.
+  The local decoder uses static scratch storage for a single worker.
+
+  font8x8_basic by Daniel Hepper
+  https://github.com/dhepper/font8x8
+  Public domain. The ASCII subset lives in firmware/main/font.inc.
+
+The firmware image links components from Espressif ESP-IDF v5.5, including
+FreeRTOS, FatFs and Newlib. Their terms remain in effect. See the notices
+in docs/licenses/ and the upstream SDK at
+https://github.com/espressif/esp-idf/tree/v5.5
+
+Python, Tk, NumPy, GCC, FFmpeg and the ESP-IDF toolchain are separate tools.
+They are not bundled with the desktop converter.
