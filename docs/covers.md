@@ -63,3 +63,15 @@ Still skips the videos. Off hides all art. **Y** toggles the built-in loop on th
 Motion art is a raw sequence of **84 × 84 baseline JPEG** frames, up to **12,288 bytes per frame**. Use MJPEG with default Huffman tables, 4:2:0 chroma, 10 fps and no container or sound. Stills can also be larger baseline JPEGs up to 4096 pixels on each side. The converter gives predictable cropping and faster loading.
 
 If the picture is missing, check the spelling, hidden double extensions, cover mode and whether the test loop is active. If audio stutters, compare Still and Off, then try a faster card or smaller loop.
+
+## Afterglow preview
+
+The [Afterglow motion cover](../previews/Afterglow.mjpg) contains 40 silent JPEG frames. For the release demo, copy it to `Music/Neon Run.mjpg`. Move the existing flower cover to a safe place first. To use the track from the source tree, pair `neon.mp3` with `neon.mjpg` instead. On the player, use M for Auto, P for Zoom + Rim and the Lime palette in C. The preview shows the firmware renderer inside an illustrated enclosure.
+
+To render the sunset yourself, use GCC, FFmpeg and a binary-safe shell such as Bash or PowerShell 7.4+. Run from the repository root.
+
+```sh
+gcc -O2 tools/afterglow.c -lm -o afterglow
+./afterglow > afterglow.rgb
+ffmpeg -n -f rawvideo -pixel_format rgb24 -video_size 168x168 -framerate 10 -i afterglow.rgb -vf "scale=84:84:flags=lanczos,format=yuvj420p" -c:v mjpeg -huffman default -q:v 3 -f mjpeg Afterglow.mjpg
+```

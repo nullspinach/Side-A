@@ -6,9 +6,9 @@
 
 [Install](docs/install.md) · [Download v1.6.0](https://github.com/nullspinach/Side-A/releases/tag/v1.6.0) · [Make a cover](docs/covers.md) · [Key map](docs/player.md) · [Build & test](docs/development.md)
 
-<img src="previews/side-a.gif" width="720" alt="Neon Run playing with a dancing flower on the sleeve and Nullspinach moving beside it">
+<img src="previews/side-a.gif" width="960" alt="An illustrated Cardputer-ADV with Buddy dancing to Neon Run beside the Afterglow motion cover">
 
-<sub>Neon Run · firmware renderer · 240 × 135 pixels at 3×</sub>
+<sub>Neon Run · firmware renderer inside an illustrated enclosure · 240 × 135 display at 3×</sub>
 
 </div>
 
@@ -20,6 +20,8 @@ Side A plays files from a microSD card. The music drives the footwork, the spect
 root@nullspinach:~$ ls /sd/Music/
 Neon Run.mp3    Neon Run.mjpg
 ```
+
+[Download the Afterglow loop](https://raw.githubusercontent.com/nullspinach/Side-A/main/previews/Afterglow.mjpg) to use the animated sunset from the preview. Save it beside your track with the same filename and a `.mjpg` extension. [Cover instructions](docs/covers.md#afterglow-preview)
 
 ## First spin
 
