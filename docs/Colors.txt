@@ -1,0 +1,103 @@
+Side A 1.6   /   Color collections
+
+No.  Collection   Name            Accent   Second   Ground   Text
+001  Originals    Lime           #D3FF30  #FF764C  #070A0E  #FAF7DA
+002  Originals    Rose           #FF5C75  #FFC24B  #090C0F  #FAF7DA
+003  Originals    Ice            #57EDFF  #FF7AB4  #0B0C11  #FAF7DA
+004  Originals    Sunset         #FFB438  #78E9C1  #0A1013  #FAF7DA
+005  Originals    Lilac          #C78BFF  #91FEC3  #070A0E  #FAF7DA
+006  Originals    Punch          #FF764C  #ECFF7A  #090C0F  #FAF7DA
+007  Originals    Denim          #79AFFF  #FFD095  #0B0E10  #FAF7DA
+008  Originals    Citrus         #F8EF4A  #7BE5F2  #0A1014  #FAF7DA
+009  Originals    Pool           #40FFC7  #FF8FB9  #070A0E  #FAF7DA
+010  Originals    Fog            #C4D8DA  #F9CC75  #090C0F  #FAF7DA
+011  Orchard      Pistachio      #B5F6A0  #FFB28A  #051912  #FFFFD8
+012  Orchard      Guava          #F4909E  #B7FFA0  #071B13  #FFFFD8
+013  Orchard      Limeade        #DFFA58  #75DCAB  #071D15  #FFFFD8
+014  Orchard      Cucumber       #7BF7AD  #F8D555  #0C1E14  #FFFFD8
+015  Orchard      Pear           #CBDD5C  #FFA38A  #051912  #FFFFD8
+016  Orchard      Basil          #58DF84  #C8A8FF  #071A14  #FFFFD8
+017  Orchard      Honeydew       #B2FFCD  #F699C9  #091B15  #FFFFD8
+018  Orchard      Fern           #91D67B  #9DEBF8  #091F18  #FFFFD8
+019  Orchard      Aloe           #86E2CD  #E3E68A  #051912  #FFFFD8
+020  Orchard      Olive          #C1CC72  #FFAB6B  #071A13  #FFFFD8
+021  After Dark   Ultraviolet    #AC91FF  #60FFEB  #160E29  #FFF0FC
+022  After Dark   Bubblegum      #FF86ED  #A7F8ED  #17102B  #FFF0FC
+023  After Dark   Laser          #73EAFF  #E3FF68  #1A122A  #FFF0FC
+024  After Dark   Glowstick      #B4FF3D  #FF79CA  #1C112D  #FFF0FC
+025  After Dark   Plasma         #F773FF  #FFA78E  #160E29  #FFF0FC
+026  After Dark   Velvet         #E49CF2  #D1FC75  #18102A  #FFF0FC
+027  After Dark   Rave           #FF6596  #60E5FF  #17122D  #FFF0FC
+028  After Dark   Strobe         #EDEAFC  #AD99FF  #1A122F  #FFF0FC
+029  After Dark   Phaser         #7EAAEF  #FF9ECE  #160E29  #FFF0FC
+030  After Dark   Haze           #BFAFFF  #FFBD5F  #181029  #FFF0FC
+031  Tidal        Reef           #48EFDE  #FF896A  #041827  #E3FAFF
+032  Tidal        Lagoon         #41D9FF  #FFE3AD  #061A28  #E3FAFF
+033  Tidal        Tide           #70AEFA  #FFABB1  #091B29  #E3FAFF
+034  Tidal        Foam           #B8FFF1  #6AC6FF  #071D2D  #E3FAFF
+035  Tidal        Manta          #A8BAFF  #E1DB73  #041827  #E3FAFF
+036  Tidal        Kelp           #6DA887  #F8E58A  #061A28  #E3FAFF
+037  Tidal        Pearl          #F3F9ED  #FD8E94  #081A29  #E3FAFF
+038  Tidal        Sail           #FCD07F  #56DDED  #061D2C  #E3FAFF
+039  Tidal        Marina         #8AC3CE  #FCBD98  #041827  #E3FAFF
+040  Tidal        Abyss          #77B6DD  #AF94FF  #061929  #E3FAFF
+041  Heat         Ember          #FF6C47  #FFED92  #240C09  #FFF1D4
+042  Heat         Saffron        #FFBB22  #FDECC7  #260E0B  #FFF1D4
+043  Heat         Brick          #E58266  #8CDEE2  #26100D  #FFF1D4
+044  Heat         Paprika        #FF9162  #E9F085  #29120C  #FFF1D4
+045  Heat         Molten         #FFCF76  #FF7AA4  #240C09  #FFF1D4
+046  Heat         Chilli         #FF6770  #FFB357  #260E0A  #FFF1D4
+047  Heat         Copper         #E7A271  #9BEDD5  #26100D  #FFF1D4
+048  Heat         Ochre          #E6BD44  #FF9393  #2A100D  #FFF1D4
+049  Heat         Apricot        #FFBD90  #FFE680  #240C09  #FFF1D4
+050  Heat         Torch          #FF943D  #BBEFA2  #250E0A  #FFF1D4
+051  Candy        Peach          #FFC2AD  #CC9AFF  #260D20  #FFF0EB
+052  Candy        Sherbet        #FFA057  #8AE5FF  #270F22  #FFF0EB
+053  Candy        Jelly          #E777C0  #A8FFD9  #281123  #FFF0EB
+054  Candy        Melon          #FF8A86  #C1ED74  #2A1322  #FFF0EB
+055  Candy        Ribbon         #EA91AD  #B8D2FF  #260D20  #FFF0EB
+056  Candy        Lychee         #FFD7E3  #FE9258  #280E21  #FFF0EB
+057  Candy        Soda           #81ECFF  #FFA7DD  #2A1023  #FFF0EB
+058  Candy        Custard        #FFEA97  #93F7E9  #291325  #FFF0EB
+059  Candy        Grape          #C698FC  #FDAFD2  #260D20  #FFF0EB
+060  Candy        Taffy          #9AEEAE  #FFD6A1  #280F21  #FFF0EB
+061  Arcade       Insert Coin    #FFDB34  #FB6681  #0A101C  #EFF3FF
+062  Arcade       Blaster        #69B0FF  #F68CF3  #0C111E  #EFF3FF
+063  Arcade       Turbo          #FE695F  #FFECB8  #0E141F  #EFF3FF
+064  Arcade       Combo          #66E590  #C5A6FF  #0F1422  #EFF3FF
+065  Arcade       Bonus          #FF99D5  #FFCC52  #0A101C  #EFF3FF
+066  Arcade       Pixel          #6EFFF0  #FF679E  #0C111D  #EFF3FF
+067  Arcade       Rocket         #FFAB4A  #92AAFF  #0C1320  #EFF3FF
+068  Arcade       Checkpoint     #D4FF8D  #7BC1FF  #0D1522  #EFF3FF
+069  Arcade       Level Up       #C2A4FF  #43E7B0  #0A101C  #EFF3FF
+070  Arcade       Warp           #76D6F5  #DCF783  #0C121D  #EFF3FF
+071  Print        Newsprint      #E8E2DA  #BCB5AD  #181512  #FFF9EE
+072  Print        Sepia          #E6C89C  #C4DBAF  #1A1713  #FFF9EE
+073  Print        Chalk          #FAF3E8  #FFA784  #1C1814  #FFF9EE
+074  Print        Graphite       #AEBAC5  #E2D7CA  #1D1A17  #FFF9EE
+075  Print        Coffee         #CFA37C  #F4DFBB  #181512  #FFF9EE
+076  Print        Brass          #DCB454  #8CD0BF  #191714  #FFF9EE
+077  Print        Linen          #E9DACA  #AFBDFF  #1B1816  #FFF9EE
+078  Print        Moss           #ADCB9A  #CEB186  #1D1915  #FFF9EE
+079  Print        Oat            #ECE0A8  #B1DEE5  #181512  #FFF9EE
+080  Print        Carbon         #BFC1BD  #F7FBFF  #1A1714  #FFF9EE
+081  Terminal     Phosphor       #42FF59  #AFFF7D  #041509  #EAFFEB
+082  Terminal     Matrix         #76D45E  #FAFF63  #06170A  #EAFFEB
+083  Terminal     Radio          #FFDF54  #70FF8F  #06190B  #EAFFEB
+084  Terminal     Teletype       #FCAC64  #FEF390  #0B1B0D  #EAFFEB
+085  Terminal     CRT            #6DEBC4  #B2F9FF  #041509  #EAFFEB
+086  Terminal     Signal         #7EF2FC  #CBF8A6  #06170A  #EAFFEB
+087  Terminal     Scope          #B4D341  #70FFBE  #06190C  #EAFFEB
+088  Terminal     Radar          #30F195  #FFF8C8  #0B1B0E  #EAFFEB
+089  Terminal     Byte           #99FA53  #FB93AC  #041509  #EAFFEB
+090  Terminal     Debug          #FA8B84  #97E290  #05170A  #EAFFEB
+091  Orbit        Aurora         #6DFFCA  #C798FF  #101227  #F4F5FF
+092  Orbit        Comet          #9ACBFF  #FFAB7A  #121328  #F4F5FF
+093  Orbit        Mars           #F88364  #FFD3A3  #141529  #F4F5FF
+094  Orbit        Saturn         #E9C782  #9ACBEE  #14172C  #F4F5FF
+095  Orbit        Venus          #F3ADCF  #FBDF75  #101227  #F4F5FF
+096  Orbit        Nova           #F4F698  #FF8EAC  #121328  #F4F5FF
+097  Orbit        Nebula         #B499FF  #FF94AC  #141429  #F4F5FF
+098  Orbit        Zenith         #A6E7FC  #DAE881  #151829  #F4F5FF
+099  Orbit        Eclipse        #D2BDF7  #FCB472  #101227  #F4F5FF
+100  Orbit        Starlight      #ECF6FD  #6EDFD2  #111429  #F4F5FF

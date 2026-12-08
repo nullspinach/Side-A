@@ -1,0 +1,400 @@
+001   Idle
+002   Blink
+003   Excited
+004   Thoughtful
+005   Listening
+006   Talking
+007   Working
+008   Warning
+009   Tired
+010   Sleeping
+011   Success
+012   Walking
+013   Greeting
+014   Confused
+015   Love
+016   Dizzy
+017   Shy
+018   Charging
+019   Curious
+020   Sneaky
+021   Happy
+022   Wink
+023   Surprised
+024   Sad
+025   Angry
+026   Proud
+027   Laughing
+028   Facepalm
+029   Relieved
+030   Determined
+031   Nervous
+032   Comforting
+033   Meditating
+034   Applauding
+035   Silly
+036   Side-eye
+037   Bass stomp
+038   Headbang
+039   Two step
+040   Moonwalk
+041   Heel kick
+042   Disco point
+043   Shuffle feet
+044   Robot pop
+045   Swoon
+046   Stargazer
+047   Homesick
+048   Butterflies
+049   Serenade
+050   Secret crush
+051   Heartbreak
+052   Warm hug
+053   Air guitar
+054   Drum roll
+055   Kick drum
+056   Snare snap
+057   Bass face
+058   Mic check
+059   Crowd surf
+060   Encore
+061   Sleepwalk
+062   Dozing off
+063   Dream flight
+064   Deep breath
+065   Cloud nine
+066   Dawn stretch
+067   Rainy day
+068   Hushed
+069   Sneak peek
+070   Caught!
+071   Oops
+072   Mischief
+073   Sugar rush
+074   Brain freeze
+075   Dramatic
+076   No skips
+077   Floor slide
+078   Stage dive
+079   Spring jump
+080   Beat bounce
+081   Spin out
+082   Wobble
+083   Free fall
+084   Victory lap
+085   Track crush
+086   Rewind
+087   Loop trance
+088   Lost signal
+089   Secret track
+090   Crate dig
+091   Soundcheck
+092   Overdrive
+093   Happy tears
+094   Grumpy
+095   Starstruck
+096   Big yawn
+097   Last dance
+098   Blown away
+099   Goofy grin
+100   Curtain call
+101   Moonwalk / Starstruck
+102   Moonwalk / Smug
+103   Moonwalk / Lovesick
+104   Moonwalk / Amped
+105   Moonwalk / Dreamy
+106   Moonwalk / Giggly
+107   Moonwalk / Dazed
+108   Moonwalk / Fierce
+109   Moonwalk / Cheeky
+110   Moonwalk / Teary
+111   Moonwalk / Stunned
+112   Moonwalk / Laser
+113   Running Man / Starstruck
+114   Running Man / Smug
+115   Running Man / Lovesick
+116   Running Man / Amped
+117   Running Man / Dreamy
+118   Running Man / Giggly
+119   Running Man / Dazed
+120   Running Man / Fierce
+121   Running Man / Cheeky
+122   Running Man / Teary
+123   Running Man / Stunned
+124   Running Man / Laser
+125   Heel Toe / Starstruck
+126   Heel Toe / Smug
+127   Heel Toe / Lovesick
+128   Heel Toe / Amped
+129   Heel Toe / Dreamy
+130   Heel Toe / Giggly
+131   Heel Toe / Dazed
+132   Heel Toe / Fierce
+133   Heel Toe / Cheeky
+134   Heel Toe / Teary
+135   Heel Toe / Stunned
+136   Heel Toe / Laser
+137   Robot / Starstruck
+138   Robot / Smug
+139   Robot / Lovesick
+140   Robot / Amped
+141   Robot / Dreamy
+142   Robot / Giggly
+143   Robot / Dazed
+144   Robot / Fierce
+145   Robot / Cheeky
+146   Robot / Teary
+147   Robot / Stunned
+148   Robot / Laser
+149   Disco Point / Starstruck
+150   Disco Point / Smug
+151   Disco Point / Lovesick
+152   Disco Point / Amped
+153   Disco Point / Dreamy
+154   Disco Point / Giggly
+155   Disco Point / Dazed
+156   Disco Point / Fierce
+157   Disco Point / Cheeky
+158   Disco Point / Teary
+159   Disco Point / Stunned
+160   Disco Point / Laser
+161   Shuffle / Starstruck
+162   Shuffle / Smug
+163   Shuffle / Lovesick
+164   Shuffle / Amped
+165   Shuffle / Dreamy
+166   Shuffle / Giggly
+167   Shuffle / Dazed
+168   Shuffle / Fierce
+169   Shuffle / Cheeky
+170   Shuffle / Teary
+171   Shuffle / Stunned
+172   Shuffle / Laser
+173   Arm Wave / Starstruck
+174   Arm Wave / Smug
+175   Arm Wave / Lovesick
+176   Arm Wave / Amped
+177   Arm Wave / Dreamy
+178   Arm Wave / Giggly
+179   Arm Wave / Dazed
+180   Arm Wave / Fierce
+181   Arm Wave / Cheeky
+182   Arm Wave / Teary
+183   Arm Wave / Stunned
+184   Arm Wave / Laser
+185   Body Roll / Starstruck
+186   Body Roll / Smug
+187   Body Roll / Lovesick
+188   Body Roll / Amped
+189   Body Roll / Dreamy
+190   Body Roll / Giggly
+191   Body Roll / Dazed
+192   Body Roll / Fierce
+193   Body Roll / Cheeky
+194   Body Roll / Teary
+195   Body Roll / Stunned
+196   Body Roll / Laser
+197   Krump / Starstruck
+198   Krump / Smug
+199   Krump / Lovesick
+200   Krump / Amped
+201   Krump / Dreamy
+202   Krump / Giggly
+203   Krump / Dazed
+204   Krump / Fierce
+205   Krump / Cheeky
+206   Krump / Teary
+207   Krump / Stunned
+208   Krump / Laser
+209   Turntable / Starstruck
+210   Turntable / Smug
+211   Turntable / Lovesick
+212   Turntable / Amped
+213   Turntable / Dreamy
+214   Turntable / Giggly
+215   Turntable / Dazed
+216   Turntable / Fierce
+217   Turntable / Cheeky
+218   Turntable / Teary
+219   Turntable / Stunned
+220   Turntable / Laser
+221   Jumpstyle / Starstruck
+222   Jumpstyle / Smug
+223   Jumpstyle / Lovesick
+224   Jumpstyle / Amped
+225   Jumpstyle / Dreamy
+226   Jumpstyle / Giggly
+227   Jumpstyle / Dazed
+228   Jumpstyle / Fierce
+229   Jumpstyle / Cheeky
+230   Jumpstyle / Teary
+231   Jumpstyle / Stunned
+232   Jumpstyle / Laser
+233   Charleston / Starstruck
+234   Charleston / Smug
+235   Charleston / Lovesick
+236   Charleston / Amped
+237   Charleston / Dreamy
+238   Charleston / Giggly
+239   Charleston / Dazed
+240   Charleston / Fierce
+241   Charleston / Cheeky
+242   Charleston / Teary
+243   Charleston / Stunned
+244   Charleston / Laser
+245   Ska Kick / Starstruck
+246   Ska Kick / Smug
+247   Ska Kick / Lovesick
+248   Ska Kick / Amped
+249   Ska Kick / Dreamy
+250   Ska Kick / Giggly
+251   Ska Kick / Dazed
+252   Ska Kick / Fierce
+253   Ska Kick / Cheeky
+254   Ska Kick / Teary
+255   Ska Kick / Stunned
+256   Ska Kick / Laser
+257   Pogo / Starstruck
+258   Pogo / Smug
+259   Pogo / Lovesick
+260   Pogo / Amped
+261   Pogo / Dreamy
+262   Pogo / Giggly
+263   Pogo / Dazed
+264   Pogo / Fierce
+265   Pogo / Cheeky
+266   Pogo / Teary
+267   Pogo / Stunned
+268   Pogo / Laser
+269   Twist / Starstruck
+270   Twist / Smug
+271   Twist / Lovesick
+272   Twist / Amped
+273   Twist / Dreamy
+274   Twist / Giggly
+275   Twist / Dazed
+276   Twist / Fierce
+277   Twist / Cheeky
+278   Twist / Teary
+279   Twist / Stunned
+280   Twist / Laser
+281   High Kick / Starstruck
+282   High Kick / Smug
+283   High Kick / Lovesick
+284   High Kick / Amped
+285   High Kick / Dreamy
+286   High Kick / Giggly
+287   High Kick / Dazed
+288   High Kick / Fierce
+289   High Kick / Cheeky
+290   High Kick / Teary
+291   High Kick / Stunned
+292   High Kick / Laser
+293   Side Glide / Starstruck
+294   Side Glide / Smug
+295   Side Glide / Lovesick
+296   Side Glide / Amped
+297   Side Glide / Dreamy
+298   Side Glide / Giggly
+299   Side Glide / Dazed
+300   Side Glide / Fierce
+301   Side Glide / Cheeky
+302   Side Glide / Teary
+303   Side Glide / Stunned
+304   Side Glide / Laser
+305   Stomp / Starstruck
+306   Stomp / Smug
+307   Stomp / Lovesick
+308   Stomp / Amped
+309   Stomp / Dreamy
+310   Stomp / Giggly
+311   Stomp / Dazed
+312   Stomp / Fierce
+313   Stomp / Cheeky
+314   Stomp / Teary
+315   Stomp / Stunned
+316   Stomp / Laser
+317   Cross Step / Starstruck
+318   Cross Step / Smug
+319   Cross Step / Lovesick
+320   Cross Step / Amped
+321   Cross Step / Dreamy
+322   Cross Step / Giggly
+323   Cross Step / Dazed
+324   Cross Step / Fierce
+325   Cross Step / Cheeky
+326   Cross Step / Teary
+327   Cross Step / Stunned
+328   Cross Step / Laser
+329   Air Drums / Starstruck
+330   Air Drums / Smug
+331   Air Drums / Lovesick
+332   Air Drums / Amped
+333   Air Drums / Dreamy
+334   Air Drums / Giggly
+335   Air Drums / Dazed
+336   Air Drums / Fierce
+337   Air Drums / Cheeky
+338   Air Drums / Teary
+339   Air Drums / Stunned
+340   Air Drums / Laser
+341   Headbang / Starstruck
+342   Headbang / Smug
+343   Headbang / Lovesick
+344   Headbang / Amped
+345   Headbang / Dreamy
+346   Headbang / Giggly
+347   Headbang / Dazed
+348   Headbang / Fierce
+349   Headbang / Cheeky
+350   Headbang / Teary
+351   Headbang / Stunned
+352   Headbang / Laser
+353   Peekaboo / Starstruck
+354   Peekaboo / Smug
+355   Peekaboo / Lovesick
+356   Peekaboo / Amped
+357   Peekaboo / Dreamy
+358   Peekaboo / Giggly
+359   Peekaboo / Dazed
+360   Peekaboo / Fierce
+361   Peekaboo / Cheeky
+362   Peekaboo / Teary
+363   Peekaboo / Stunned
+364   Peekaboo / Laser
+365   Bat Hang / Starstruck
+366   Bat Hang / Smug
+367   Bat Hang / Lovesick
+368   Bat Hang / Amped
+369   Bat Hang / Dreamy
+370   Bat Hang / Giggly
+371   Bat Hang / Dazed
+372   Bat Hang / Fierce
+373   Bat Hang / Cheeky
+374   Bat Hang / Teary
+375   Bat Hang / Stunned
+376   Bat Hang / Laser
+377   Dash / Starstruck
+378   Dash / Smug
+379   Dash / Lovesick
+380   Dash / Amped
+381   Dash / Dreamy
+382   Dash / Giggly
+383   Dash / Dazed
+384   Dash / Fierce
+385   Dash / Cheeky
+386   Dash / Teary
+387   Dash / Stunned
+388   Dash / Laser
+389   Freeze / Starstruck
+390   Freeze / Smug
+391   Freeze / Lovesick
+392   Freeze / Amped
+393   Freeze / Dreamy
+394   Freeze / Giggly
+395   Freeze / Dazed
+396   Freeze / Fierce
+397   Freeze / Cheeky
+398   Freeze / Teary
+399   Freeze / Stunned
+400   Freeze / Laser
